@@ -209,7 +209,7 @@ Full publication list is available on [google scholar](https://scholar.google.co
           <a href="/papers/glassrecon/glassrecon-v3.pdf"><img alt="PDF" src="https://img.shields.io/badge/PDF-Download-brightgreen.svg"/></a>
           <a href="https://arxiv.org/pdf/2604.18336"><img src="https://img.shields.io/badge/ArXiv-2604.18336-004088.svg"/></a>
           <a href="https://jarvisyjw.github.io/GlassRecon/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-blue?style=flat"></a>
-          <a href="https://github.com/JMamie/GlassRecon"><img alt="Code" src="https://img.shields.io/github/stars/JMamie/GlassRecon"></a>
+          <a href="https://github.com/jarvisyjw/GlassRecon"><img alt="Code" src="https://img.shields.io/github/stars/jarvisyjw/GlassRecon"></a>
         </td>
       </tr>
     </table>
