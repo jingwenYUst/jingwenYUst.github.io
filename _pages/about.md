@@ -25,13 +25,12 @@ News
 
     <li><strong>Dec/2026</strong>: 🎉🎉🎉 Our paper <a href="https://arxiv.org/abs/2611.06378">UniLoop</a> won the <strong>Best Student Paper Award</strong> at IEEE ROBIO 2026!</li>
     <li><Strong>Sept/2026</strong>: 🎉🎉🎉 "Cross-Modality Diffusion for Descriptor Manifold Translation in Visible-Infrared Matching" is accepted to RA-L 2026, congrats to Mr. Zeng, Prof. Wu and all the co-authors. </li>
-    <li><Strong>Sept/2026</strong>: 🎉🎉🎉 Super excited to share that "Enhancing Glass Surface Reconstruction via Depth Prior for Robot Navigation", on which Jianmin and I are co-first authors, has been nominated for the IROS 2026 Best Paper / Best Student Paper Award session! It is <strong><em>one of only 10 papers selected out of 1,933 (0.52%)</em></strong>.</li>
-   <li><Strong>Sept/2026</strong>: 🎉🎉🎉 OpenNavMap is accepted to TRO 2026. Congrats to my Dr. Jianhao Jiao and Dr. Changkun Liu and etc. Check out the <a href="https://rpl-cs-ucl.github.io/OpenNavMap_page/"> Project Page </a> for more details.</li>
-  <li><Strong>July/2026</strong>: 🎉🎉🎉 VG-Mapping: Variation-Aware 3D Gaussians for Online Semi-static Scene Mapping, is accepted to RA-L 2026. Congrats to Mr. Yicheng He. Check out the <a href="https://arxiv.org/pdf/2510.09962"> Paper </a> for more details.</li>
+    <li><Strong>Sept/2026</strong>: 🎉🎉🎉 Super excited to share that "Enhancing Glass Surface Reconstruction via Depth Prior for Robot Navigation", on which Jiamin and I are co-first authors, has been nominated for the IROS 2026 Best Paper / Best Student Paper Award session! It is <strong><em>one of only 10 papers selected out of 1,933 (0.52%)</em></strong>.</li>
+   <li><Strong>Sept/2026</strong>: 🎉🎉🎉 OpenNavMap is accepted to TRO 2026. Congrats to Dr. Jianhao Jiao, Dr. Changkun Liu and all the co-authors. Check out the <a href="https://rpl-cs-ucl.github.io/OpenNavMap_page/"> Project Page </a> for more details.</li>
+  <li><Strong>July/2026</strong>: 🎉🎉🎉 VG-Mapping: Variation-aware Density Control for Online 3D Gaussian Mapping in Semi-static Scenes, is accepted to RA-L 2026. Congrats to Mr. Yicheng He. Check out the <a href="https://arxiv.org/pdf/2510.09962"> Paper </a> for more details.</li>
   <li><Strong>June/2026</strong>: 🎉🎉🎉 Enhancing Glass Surface Reconstruction via Depth Prior for Robot Navigation, is accepted to IROS 2026. Congrats to my co-first author Miss. Jiamin Zheng. Check out the <a href="https://arxiv.org/pdf/2604.18336"> Paper </a> for more details.</li>
   <li><Strong>June/2026</strong>: 🎉🎉🎉 TARIC: Memory-Augmented Traversability-Aware Outdoor VLN under Interrupted Semantic Cues, is accepted to RAL 2026. Congrats to Mr. Tianle ZENG. Check out the <a href="https://ieeexplore.ieee.org/document/11578332"> Paper </a> for more details.</li>
-    <li><Strong>June/2026</strong>: 🎉🎉🎉 VUOD:Versatile Unsupervised Outlier Detection via
-Exploiting Intrinsic Separability, is accepted to ECCV 2026. Congrats to Dr. Zhonghang LIU. Check out the <a href="https://zhliu-uod.github.io/VUOD/"> Project Page </a> for more details.</li>
+    <li><Strong>June/2026</strong>: 🎉🎉🎉 VUOD: A Versatile Unsupervised Outlier Detection Framework for Natural, Industrial, Medical Images and Beyond, is accepted to ECCV 2026. Congrats to Dr. Zhonghang LIU. Check out the <a href="https://zhliu-uod.github.io/VUOD/"> Project Page </a> for more details.</li>
     <li><Strong>April/2026</strong>: 🎉🎉🎉 ROVER is accepted to IEEE Trans. on Automation Science and Engineering, T-ASE. Check out the <a href="https://arxiv.org/pdf/2508.13488"> Paper </a> for more details.</li>
     <li><Strong>April/2026</strong>: 🎉 Start developing a ArXiv daily paper reader, please check out the <em>Daily Paper Reader</em> page on the home page.</li>
     <li><strong>March/2026</strong>: 🎉🎉🎉 TPT-Bench is accepted to IJRR! Check our <a href="https://medlartea.github.io/tpt-bench/"> project page</a> for more details.</li>
@@ -102,7 +101,7 @@ Awards:
             <img src="../images/certificate_IROS2025_OWN.png" alt="hpp" style="border-style: none" >
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <papertitle><strong>OPENNAVMAP</strong>: Multi-Session Structure-Free Topometric Mapping for Scalable Visual Navigation
+              <papertitle><strong>OpenNavMap</strong>: Multi-Session Appearance-Based Topometric Mapping for Scalable Visual Navigation
               </papertitle>
             <br>
             Jianhao Jiao, Changkun Liu, <strong>Jingwen Yu</strong>, Dimitrios Kanoulas
@@ -235,7 +234,7 @@ Full publication list is available on [google scholar](https://scholar.google.co
           <img src="../images/tro_teaser2.gif" alt="hpp" style="border-style: none" >
         </td>
         <td style="padding:20px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-            <papertitle>OpenNavMap: Structure-Free Topometric Mapping via Large-Scale Collaborative Localization
+            <papertitle>OpenNavMap: Multi-Session Appearance-Based Topometric Mapping for Scalable Visual Navigation
             </papertitle>
           <br>
             Jianhao Jiao, Changkun Liu, <strong>Jingwen Yu</strong>, Boyi Liu, Qianyi Zhang, Yue Wang, Dimitrios Kanoulas
