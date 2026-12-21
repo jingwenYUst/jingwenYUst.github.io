@@ -23,6 +23,7 @@ News
 <div style="max-height: 220px; overflow-y: auto; padding-right: 8px; border-left: 3px solid #e6e6e6; padding-left: 12px;">
   <ul style="margin-top: 0; margin-bottom: 0;">
 
+    <li><strong>Dec/2026</strong>: 🎉🎉🎉 Our paper <a href="https://arxiv.org/abs/2611.06378">UniLoop</a> won the <strong>Best Student Paper Award</strong> at IEEE ROBIO 2026!</li>
     <li><Strong>Sept/2026</strong>: 🎉🎉🎉 "Cross-Modality Diffusion for Descriptor Manifold Translation in Visible-Infrared Matching" is accepted to RA-L 2026, congrats to Mr. Zeng, Prof. Wu and all the co-authors. </li>
     <li><Strong>Sept/2026</strong>: 🎉🎉🎉 Super excited to share that "Enhancing Glass Surface Reconstruction via Depth Prior for Robot Navigation", on which Jianmin and I are co-first authors, has been nominated for the IROS 2026 Best Paper / Best Student Paper Award session! It is <strong><em>one of only 10 papers selected out of 1,933 (0.52%)</em></strong>.</li>
    <li><Strong>Sept/2026</strong>: 🎉🎉🎉 OpenNavMap is accepted to TRO 2026. Congrats to my Dr. Jianhao Jiao and Dr. Changkun Liu and etc. Check out the <a href="https://rpl-cs-ucl.github.io/OpenNavMap_page/"> Project Page </a> for more details.</li>
@@ -42,12 +43,26 @@ Exploiting Intrinsic Separability, is accepted to ECCV 2026. Congrats to Dr. Zho
   </ul>
 </div>
 
-<em>Last update on Nov. 06, 2026.</em>
+<em>Last update on Dec. 21, 2026.</em>
 
 Awards:
 ======
 <html>
   <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+        <tr>
+          <td style="padding:20px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+            <a href="../images/robio2026-uniloop-best-student-paper.pdf">
+              <img src="../images/robio2026-uniloop-best-student-paper.png" alt="UniLoop Best Student Paper certificate at IEEE ROBIO 2026" style="border-style: none" >
+            </a>
+          </td>
+          <td style="padding:20px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+              <papertitle><strong>UniLoop</strong>: Unified Loop Closure Detection from Retrieval to Geometric Verification and Relative Pose Estimation</papertitle><br>
+              <strong>Jingwen Yu<sup>*</sup></strong>, Pengyu Wang<sup>*</sup>, Jin Wu, Weinan Chen, Ping Tan, and Hong Zhang<br>
+              <sup>*</sup> Equal contribution<br>
+              <em>IEEE International Conference on Robotics and Biomimetics (ROBIO), 2026.</em><br>
+              <em><strong>Best Student Paper.</strong></em><br>
+          </td>
+        </tr>
         <tr>
           <td style="padding:20px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
             <img src="../images/iros2026-best-paper-finalist.png" alt="IROS 2026 Best Paper Finalist award" style="border-style: none" >
@@ -127,6 +142,7 @@ Full publication list is available on [google scholar](https://scholar.google.co
               <strong>Jingwen Yu<sup>*</sup></strong>, Pengyu Wang<sup>*</sup>, Jin Wu, Weinan Chen, Ping Tan, and Hong Zhang<br>
               <sup>*</sup> Equal contribution<br>
               <em>IEEE International Conference on Robotics and Biomimetics (ROBIO), 2026.</em><br>
+              <em><strong>Best Student Paper.</strong></em><br>
               <a href="https://arxiv.org/abs/2611.06378"><img alt="UniLoop paper on arXiv" src="https://img.shields.io/badge/ArXiv-2611.06378-004088.svg"/></a>
             </td>
           </tr>
