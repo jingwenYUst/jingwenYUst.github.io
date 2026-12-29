@@ -225,8 +225,10 @@ Full publication list is available on [google scholar](https://scholar.google.co
           <a href="/papers/glassrecon/"><img alt="Paper Page" src="https://img.shields.io/badge/Paper-Page-blue?style=flat"></a>
           <a href="/papers/glassrecon/glassrecon-v3.pdf"><img alt="PDF" src="https://img.shields.io/badge/PDF-Download-brightgreen.svg"/></a>
           <a href="https://arxiv.org/pdf/2604.18336"><img src="https://img.shields.io/badge/ArXiv-2604.18336-004088.svg"/></a>
+          <a href="https://ieeexplore.ieee.org/document/11776479/"><img alt="IEEE Xplore paper" src="https://img.shields.io/badge/IEEE/RSJ-Paper-004088"/></a>
           <a href="https://jarvisyjw.github.io/GlassRecon/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-blue?style=flat"></a>
           <a href="https://github.com/jarvisyjw/GlassRecon"><img alt="Code" src="https://img.shields.io/github/stars/jarvisyjw/GlassRecon"></a>
+          <a href="https://youtu.be/eILUflyGYO8"><img alt="Youtube" src="https://img.shields.io/badge/Video-Youtube-red"/></a>
           <a href="https://www.bilibili.com/video/BV1naaG6QEoV/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-blue"/></a>
         </td>
       </tr>
