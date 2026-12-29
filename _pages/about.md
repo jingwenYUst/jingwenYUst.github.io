@@ -143,6 +143,7 @@ Full publication list is available on [google scholar](https://scholar.google.co
               <em>IEEE International Conference on Robotics and Biomimetics (ROBIO), 2026.</em><br>
               <em><strong>Best Student Paper.</strong></em><br>
               <a href="https://arxiv.org/abs/2611.06378"><img alt="UniLoop paper on arXiv" src="https://img.shields.io/badge/ArXiv-2611.06378-004088.svg"/></a>
+              <a href="https://jarvisyjw.github.io/UniLoop-Open/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-blue?style=flat"></a>
             </td>
           </tr>
     </table>
