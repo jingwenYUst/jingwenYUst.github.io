@@ -180,7 +180,7 @@ Full publication list is available on [google scholar](https://scholar.google.co
                 <strong>Jingwen Yu</strong>, Jiayi Yang, Jianhao Jiao, Anjun Hu, Zhonghang Liu, Jiankun Wang, Ping Tan, and Hong Zhang
               <br>
               <em>IEEE Trans. on Automation Science and Engineering (T-ASE), 2026.</em><br>
-              <a href="https://arxiv.org/pdf/2508.13488"><img src="https://img.shields.io/badge/ArXiv-2407.11736-004088.svg"/></a>
+              <a href="https://arxiv.org/pdf/2508.13488"><img src="https://img.shields.io/badge/ArXiv-2508.13488-004088.svg"/></a>
               <a href="https://ieeexplore.ieee.org/document/11482192/"><img src="https://img.shields.io/badge/IEEE/RSJ-Paper-004088"/></a>
               <a href="https://rover-lcv.github.io/"><img alt="Static Badge" src="https://img.shields.io/badge/Project-Page-blue?style=flat"></a>
               <a href="https://github.com/jarvisyjw/ROVER"><img alt="Code" src="https://img.shields.io/github/stars/jarvisyjw/ROVER" /></a>
