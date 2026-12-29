@@ -32,6 +32,7 @@ citation_pdf_path: "/papers/glassrecon/glassrecon-v3.pdf"
   <a href="https://arxiv.org/abs/2604.18336"><img alt="arXiv" src="https://img.shields.io/badge/ArXiv-2604.18336-004088.svg"/></a>
   <a href="https://jarvisyjw.github.io/GlassRecon/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-blue?style=flat"/></a>
   <a href="https://github.com/JMamie/GlassRecon"><img alt="Code" src="https://img.shields.io/github/stars/JMamie/GlassRecon"/></a>
+  <a href="https://www.bilibili.com/video/BV1naaG6QEoV/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-blue"/></a>
 </p>
 
 ## Abstract
@@ -44,3 +45,4 @@ Indoor robot navigation is often compromised by glass surfaces, which severely c
 - arXiv: <https://arxiv.org/abs/2604.18336>
 - Project page: <https://jarvisyjw.github.io/GlassRecon/>
 - Code and dataset: <https://github.com/JMamie/GlassRecon>
+- Video (Bilibili): <https://www.bilibili.com/video/BV1naaG6QEoV/>

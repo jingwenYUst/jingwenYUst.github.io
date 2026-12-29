@@ -184,6 +184,7 @@ Full publication list is available on [google scholar](https://scholar.google.co
               <a href="https://ieeexplore.ieee.org/document/11482192/"><img src="https://img.shields.io/badge/IEEE/RSJ-Paper-004088"/></a>
               <a href="https://rover-lcv.github.io/"><img alt="Static Badge" src="https://img.shields.io/badge/Project-Page-blue?style=flat"></a>
               <a href="https://github.com/jarvisyjw/ROVER"><img alt="Code" src="https://img.shields.io/github/stars/jarvisyjw/ROVER" /></a>
+              <a href="https://www.bilibili.com/video/BV1t4pm6zE2e/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-blue"/></a>
             </td>
           </tr>
     </table>
@@ -226,6 +227,7 @@ Full publication list is available on [google scholar](https://scholar.google.co
           <a href="https://arxiv.org/pdf/2604.18336"><img src="https://img.shields.io/badge/ArXiv-2604.18336-004088.svg"/></a>
           <a href="https://jarvisyjw.github.io/GlassRecon/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-blue?style=flat"></a>
           <a href="https://github.com/jarvisyjw/GlassRecon"><img alt="Code" src="https://img.shields.io/github/stars/jarvisyjw/GlassRecon"></a>
+          <a href="https://www.bilibili.com/video/BV1naaG6QEoV/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-blue"/></a>
         </td>
       </tr>
     </table>
